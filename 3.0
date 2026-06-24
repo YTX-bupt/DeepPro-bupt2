@@ -1,0 +1,163 @@
+Collecting torch
+  Downloading torch-2.4.1-cp38-cp38-win_amd64.whl.metadata (27 kB)
+Collecting torchvision
+  Downloading torchvision-0.19.1-cp38-cp38-win_amd64.whl.metadata (6.1 kB)
+Collecting opencv-python
+  Downloading opencv_python-4.13.0.92-cp37-abi3-win_amd64.whl.metadata (20 kB)
+Collecting pillow
+  Downloading pillow-10.4.0-cp38-cp38-win_amd64.whl.metadata (9.3 kB)
+Collecting scikit-image
+  Downloading scikit_image-0.21.0-cp38-cp38-win_amd64.whl.metadata (14 kB)
+Collecting imageio
+  Downloading imageio-2.35.1-py3-none-any.whl.metadata (4.9 kB)
+Collecting tifffile
+  Downloading tifffile-2023.7.10-py3-none-any.whl.metadata (31 kB)
+Collecting numpy
+  Downloading numpy-1.24.4-cp38-cp38-win_amd64.whl.metadata (5.6 kB)
+Collecting scipy
+  Downloading scipy-1.10.1-cp38-cp38-win_amd64.whl.metadata (58 kB)
+Collecting pandas
+  Downloading pandas-2.0.3-cp38-cp38-win_amd64.whl.metadata (18 kB)
+Collecting scikit-learn
+  Downloading scikit_learn-1.3.2-cp38-cp38-win_amd64.whl.metadata (11 kB)
+Collecting bm3d
+  Downloading bm3d-4.0.2-py3-none-any.whl.metadata (2.3 kB)
+Collecting bm4d
+  Downloading bm4d-4.2.4-py3-none-any.whl.metadata (3.1 kB)
+Collecting PyWavelets
+  Downloading PyWavelets-1.4.1-cp38-cp38-win_amd64.whl.metadata (1.9 kB)
+Collecting matplotlib
+  Downloading matplotlib-3.7.5-cp38-cp38-win_amd64.whl.metadata (5.8 kB)
+Collecting plotly
+  Downloading plotly-6.8.0-py3-none-any.whl.metadata (9.0 kB)
+Collecting filterpy
+  Downloading filterpy-1.4.5.zip (177 kB)
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Collecting thop
+  Downloading thop-0.1.1.post2209072238-py3-none-any.whl.metadata (2.7 kB)
+Collecting tqdm
+  Downloading tqdm-4.68.2-py3-none-any.whl.metadata (58 kB)
+Collecting joblib
+  Downloading joblib-1.4.2-py3-none-any.whl.metadata (5.4 kB)
+Collecting networkx
+  Downloading networkx-3.1-py3-none-any.whl.metadata (5.3 kB)
+Collecting filelock (from torch)
+  Downloading filelock-3.16.1-py3-none-any.whl.metadata (2.9 kB)
+Collecting typing-extensions>=4.8.0 (from torch)
+  Downloading typing_extensions-4.13.2-py3-none-any.whl.metadata (3.0 kB)
+Collecting sympy (from torch)
+  Downloading sympy-1.13.3-py3-none-any.whl.metadata (12 kB)
+Collecting jinja2 (from torch)
+  Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting fsspec (from torch)
+  Downloading fsspec-2025.3.0-py3-none-any.whl.metadata (11 kB)
+Collecting packaging>=21 (from scikit-image)
+  Downloading packaging-26.2-py3-none-any.whl.metadata (3.5 kB)
+Collecting lazy_loader>=0.2 (from scikit-image)
+  Downloading lazy_loader-0.4-py3-none-any.whl.metadata (7.6 kB)
+Collecting python-dateutil>=2.8.2 (from pandas)
+  Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+Collecting pytz>=2020.1 (from pandas)
+  Downloading pytz-2026.2-py2.py3-none-any.whl.metadata (22 kB)
+Collecting tzdata>=2022.1 (from pandas)
+  Downloading tzdata-2026.2-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting threadpoolctl>=2.0.0 (from scikit-learn)
+  Downloading threadpoolctl-3.5.0-py3-none-any.whl.metadata (13 kB)
+INFO: pip is looking at multiple versions of bm4d to determine which version is compatible with other requirements. This could take a while.
+Collecting bm3d
+  Downloading bm3d-4.0.1-py3-none-any.whl.metadata (2.1 kB)
+Collecting bm4d
+  Downloading bm4d-4.2.3-py3-none-any.whl.metadata (2.4 kB)
+Collecting contourpy>=1.0.1 (from matplotlib)
+  Downloading contourpy-1.1.1-cp38-cp38-win_amd64.whl.metadata (5.9 kB)
+Collecting cycler>=0.10 (from matplotlib)
+  Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools>=4.22.0 (from matplotlib)
+  Downloading fonttools-4.57.0-cp38-cp38-win_amd64.whl.metadata (104 kB)
+Collecting kiwisolver>=1.0.1 (from matplotlib)
+  Downloading kiwisolver-1.4.7-cp38-cp38-win_amd64.whl.metadata (6.4 kB)
+Collecting pyparsing>=2.3.1 (from matplotlib)
+  Downloading pyparsing-3.1.4-py3-none-any.whl.metadata (5.1 kB)
+Collecting importlib-resources>=3.2.0 (from matplotlib)
+  Downloading importlib_resources-6.4.5-py3-none-any.whl.metadata (4.0 kB)
+Collecting narwhals>=1.15.1 (from plotly)
+  Downloading narwhals-1.42.1-py3-none-any.whl.metadata (11 kB)
+Collecting colorama (from tqdm)
+  Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting zipp>=3.1.0 (from importlib-resources>=3.2.0->matplotlib)
+  Downloading zipp-3.20.2-py3-none-any.whl.metadata (3.7 kB)
+Collecting six>=1.5 (from python-dateutil>=2.8.2->pandas)
+  Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Collecting MarkupSafe>=2.0 (from jinja2->torch)
+  Downloading MarkupSafe-2.1.5-cp38-cp38-win_amd64.whl.metadata (3.1 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy->torch)
+  Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Downloading torch-2.4.1-cp38-cp38-win_amd64.whl (199.4 MB)
+   --------------------------------------- 199.4/199.4 MB 28.8 MB/s eta 0:00:00
+Downloading torchvision-0.19.1-cp38-cp38-win_amd64.whl (1.3 MB)
+   ---------------------------------------- 1.3/1.3 MB 33.1 MB/s eta 0:00:00
+Downloading opencv_python-4.13.0.92-cp37-abi3-win_amd64.whl (40.2 MB)
+   ---------------------------------------- 40.2/40.2 MB 29.1 MB/s eta 0:00:00
+Downloading pillow-10.4.0-cp38-cp38-win_amd64.whl (2.6 MB)
+   ---------------------------------------- 2.6/2.6 MB 24.4 MB/s eta 0:00:00
+Downloading scikit_image-0.21.0-cp38-cp38-win_amd64.whl (22.7 MB)
+   ---------------------------------------- 22.7/22.7 MB 29.9 MB/s eta 0:00:00
+Downloading imageio-2.35.1-py3-none-any.whl (315 kB)
+Downloading tifffile-2023.7.10-py3-none-any.whl (220 kB)
+Downloading numpy-1.24.4-cp38-cp38-win_amd64.whl (14.9 MB)
+   ---------------------------------------- 14.9/14.9 MB 30.1 MB/s eta 0:00:00
+Downloading scipy-1.10.1-cp38-cp38-win_amd64.whl (42.2 MB)
+   ---------------------------------------- 42.2/42.2 MB 34.9 MB/s eta 0:00:00
+Downloading pandas-2.0.3-cp38-cp38-win_amd64.whl (10.8 MB)
+   ---------------------------------------- 10.8/10.8 MB 29.3 MB/s eta 0:00:00
+Downloading scikit_learn-1.3.2-cp38-cp38-win_amd64.whl (9.3 MB)
+   ---------------------------------------- 9.3/9.3 MB 36.0 MB/s eta 0:00:00
+Downloading bm4d-4.2.3-py3-none-any.whl (1.1 MB)
+   ---------------------------------------- 1.1/1.1 MB 26.0 MB/s eta 0:00:00
+Downloading bm3d-4.0.1-py3-none-any.whl (10.0 kB)
+Downloading PyWavelets-1.4.1-cp38-cp38-win_amd64.whl (4.2 MB)
+   ---------------------------------------- 4.2/4.2 MB 31.3 MB/s eta 0:00:00
+Downloading matplotlib-3.7.5-cp38-cp38-win_amd64.whl (7.5 MB)
+   ---------------------------------------- 7.5/7.5 MB 30.8 MB/s eta 0:00:00
+Downloading plotly-6.8.0-py3-none-any.whl (9.9 MB)
+   ---------------------------------------- 9.9/9.9 MB 36.2 MB/s eta 0:00:00
+Downloading thop-0.1.1.post2209072238-py3-none-any.whl (15 kB)
+Downloading tqdm-4.68.2-py3-none-any.whl (78 kB)
+Downloading joblib-1.4.2-py3-none-any.whl (301 kB)
+Downloading networkx-3.1-py3-none-any.whl (2.1 MB)
+   ---------------------------------------- 2.1/2.1 MB 38.5 MB/s eta 0:00:00
+Downloading contourpy-1.1.1-cp38-cp38-win_amd64.whl (477 kB)
+Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading fonttools-4.57.0-cp38-cp38-win_amd64.whl (1.5 MB)
+   ---------------------------------------- 1.5/1.5 MB 27.0 MB/s eta 0:00:00
+Downloading importlib_resources-6.4.5-py3-none-any.whl (36 kB)
+Downloading kiwisolver-1.4.7-cp38-cp38-win_amd64.whl (55 kB)
+Downloading lazy_loader-0.4-py3-none-any.whl (12 kB)
+Downloading narwhals-1.42.1-py3-none-any.whl (359 kB)
+Downloading packaging-26.2-py3-none-any.whl (100 kB)
+Downloading pyparsing-3.1.4-py3-none-any.whl (104 kB)
+Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+Downloading pytz-2026.2-py2.py3-none-any.whl (510 kB)
+Downloading threadpoolctl-3.5.0-py3-none-any.whl (18 kB)
+Downloading typing_extensions-4.13.2-py3-none-any.whl (45 kB)
+Downloading tzdata-2026.2-py2.py3-none-any.whl (349 kB)
+Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Downloading filelock-3.16.1-py3-none-any.whl (16 kB)
+Downloading fsspec-2025.3.0-py3-none-any.whl (193 kB)
+Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading sympy-1.13.3-py3-none-any.whl (6.2 MB)
+   ---------------------------------------- 6.2/6.2 MB 34.5 MB/s eta 0:00:00
+Downloading MarkupSafe-2.1.5-cp38-cp38-win_amd64.whl (17 kB)
+Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+   --------------------------------------- 536.2/536.2 kB 18.3 MB/s eta 0:00:00
+Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+Downloading zipp-3.20.2-py3-none-any.whl (9.2 kB)
+Building wheels for collected packages: filterpy
+  Building wheel for filterpy (setup.py): started
+  Building wheel for filterpy (setup.py): finished with status 'done'
+  Created wheel for filterpy: filename=filterpy-1.4.5-py3-none-any.whl size=110541 sha256=6b763c8ac1236fe84fc3656063e36aa949986af8c96ab78d881bf0824b998ad5
+  Stored in directory: c:\users\袁天翔\appdata\local\pip\cache\wheels\fe\f6\cb\40331472edf4fd399b8cad02973c6acbdf26898342928327fe
+Successfully built filterpy
+Installing collected packages: pytz, mpmath, zipp, tzdata, typing-extensions, threadpoolctl, sympy, six, pyparsing, pillow, packaging, numpy, networkx, narwhals, MarkupSafe, kiwisolver, joblib, fsspec, fonttools, filelock, cycler, colorama, tqdm, tifffile, scipy, PyWavelets, python-dateutil, plotly, opencv-python, lazy_loader, jinja2, importlib-resources, imageio, contourpy, torch, scikit-learn, scikit-image, pandas, matplotlib, bm4d, torchvision, thop, filterpy, bm3d
+Successfully installed MarkupSafe-2.1.5 PyWavelets-1.4.1 bm3d-4.0.1 bm4d-4.2.3 colorama-0.4.6 contourpy-1.1.1 cycler-0.12.1 filelock-3.16.1 filterpy-1.4.5 fonttools-4.57.0 fsspec-2025.3.0 imageio-2.35.1 importlib-resources-6.4.5 jinja2-3.1.6 joblib-1.4.2 kiwisolver-1.4.7 lazy_loader-0.4 matplotlib-3.7.5 mpmath-1.3.0 narwhals-1.42.1 networkx-3.1 numpy-1.24.4 opencv-python-4.13.0.92 packaging-26.2 pandas-2.0.3 pillow-10.4.0 plotly-6.8.0 pyparsing-3.1.4 python-dateutil-2.9.0.post0 pytz-2026.2 scikit-image-0.21.0 scikit-learn-1.3.2 scipy-1.10.1 six-1.17.0 sympy-1.13.3 thop-0.1.1.post2209072238 threadpoolctl-3.5.0 tifffile-2023.7.10 torch-2.4.1 torchvision-0.19.1 tqdm-4.68.2 typing-extensions-4.13.2 tzdata-2026.2 zipp-3.20.2
